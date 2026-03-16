@@ -1,0 +1,9 @@
+global using System;
+global using System.Numerics;
+global using BenchmarkDotNet.Attributes;
+global using BenchmarkDotNet.Running;
+global using BilliardsPhysics;
+global using BilliardsPhysics.Core;
+global using BilliardsPhysics.Collision;
+global using BilliardsPhysics.Dynamics;
+global using BilliardsPhysics.Table;
